@@ -39,7 +39,7 @@ img{max-width:100%;height:auto}
     radial-gradient(60% 50% at 85% 40%,rgba(120,70,110,.35),transparent 70%),
     linear-gradient(180deg,#0a1135 0%,#121a4a 55%,#0b1238 100%);
   padding:42px 0 20px}
-.dt-hero:before{content:"";position:absolute;left:0;right:0;bottom:0;height:62%;opacity:.55;pointer-events:none;
+.dt-hero:before{content:"";position:absolute;left:0;right:0;bottom:0;height:62%;opacity:.35;pointer-events:none;
   background:
     linear-gradient(90deg,transparent 0 2%,#0d1440 2% 6%,transparent 6% 7%,#0f1748 7% 10%,transparent 10% 12%,#0c1342 12% 17%,transparent 17% 19%,#101850 19% 22%,transparent 22% 78%,#0f1748 78% 82%,transparent 82% 84%,#0c1342 84% 89%,transparent 89% 91%,#101850 91% 96%,transparent 96%);
   -webkit-mask:linear-gradient(180deg,transparent,#000 30%);mask:linear-gradient(180deg,transparent,#000 30%)}
