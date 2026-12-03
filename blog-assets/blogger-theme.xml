@@ -1,0 +1,342 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE html>
+<html b:css='false' b:defaultwidgetversion='2' b:layoutsVersion='3' b:responsive='true' b:templateVersion='1.0.0' expr:dir='data:blog.languageDirection' lang='ko' xmlns='http://www.w3.org/1999/xhtml' xmlns:b='http://www.google.com/2005/gml/b' xmlns:data='http://www.google.com/2005/gml/data' xmlns:expr='http://www.google.com/2005/gml/expr'>
+<head>
+<meta charset='UTF-8'/>
+<meta content='width=device-width, initial-scale=1' name='viewport'/>
+<b:include data='blog' name='all-head-content'/>
+<b:if cond='data:view.isHomepage'>
+<title>안양 세무사 한성민 | 달란트 세무회계 (범계역)</title>
+<meta content='안양 범계역 달란트 세무회계 한성민 세무사의 세금 블로그. 상속세·증여세, 양도소득세 경정청구, 법인 전략, 사업자 기장까지 안양·평촌·과천·군포·의왕 사장님과 가족의 세금을 쉽게 풀어 드립니다. 대표번호 031-360-5857.' name='description'/>
+<b:else/>
+<title><data:view.title.escaped/> | 안양 세무사 한성민</title>
+</b:if>
+<link href='https://fonts.googleapis.com' rel='preconnect'/>
+<link href='https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&amp;display=swap' rel='stylesheet'/>
+<b:skin><![CDATA[
+/* 달란트 세무회계 – 네이버 블로그(dallanttax) 디자인을 옮긴 테마 */
+:root{
+  --navy-1:#1b2a73; --navy-2:#0a1038; --navy-3:#0b1340; --ink:#101a46;
+  --gold:#c9a24f; --gold-2:#f0d48c; --gold-3:#e2b864; --gold-4:#f6e2a8;
+  --text:#222; --muted:#666; --line:#e6e6ea; --bg:#ffffff;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif;font-size:16px;line-height:1.75;word-break:keep-all}
+a{color:inherit}
+img{max-width:100%;height:auto}
+.wrap{max-width:966px;margin:0 auto;padding:0 16px}
+
+/* ===== 헤더: 야경 + 네이비/골드 카드 ===== */
+.dt-hero{position:relative;overflow:hidden;color:#fff;
+  background:
+    radial-gradient(2px 2px at 8% 62%,rgba(255,214,140,.55),transparent 60%),
+    radial-gradient(2px 2px at 14% 70%,rgba(255,214,140,.45),transparent 60%),
+    radial-gradient(2px 2px at 20% 58%,rgba(255,214,140,.5),transparent 60%),
+    radial-gradient(2px 2px at 83% 64%,rgba(255,214,140,.5),transparent 60%),
+    radial-gradient(2px 2px at 90% 72%,rgba(255,214,140,.45),transparent 60%),
+    radial-gradient(2px 2px at 76% 58%,rgba(255,214,140,.5),transparent 60%),
+    radial-gradient(60% 50% at 85% 40%,rgba(120,70,110,.35),transparent 70%),
+    linear-gradient(180deg,#0a1135 0%,#121a4a 55%,#0b1238 100%);
+  padding:42px 0 20px}
+.dt-hero:before{content:"";position:absolute;left:0;right:0;bottom:0;height:62%;opacity:.55;pointer-events:none;
+  background:
+    linear-gradient(90deg,transparent 0 2%,#0d1440 2% 6%,transparent 6% 7%,#0f1748 7% 10%,transparent 10% 12%,#0c1342 12% 17%,transparent 17% 19%,#101850 19% 22%,transparent 22% 78%,#0f1748 78% 82%,transparent 82% 84%,#0c1342 84% 89%,transparent 89% 91%,#101850 91% 96%,transparent 96%);
+  -webkit-mask:linear-gradient(180deg,transparent,#000 30%);mask:linear-gradient(180deg,transparent,#000 30%)}
+.dt-card{position:relative;max-width:786px;margin:0 auto;display:flex;gap:30px;align-items:stretch;
+  background:rgba(10,16,56,.88);border:1px solid var(--gold);border-radius:14px;padding:30px 26px 22px}
+.dt-card:before{content:"";position:absolute;top:-1px;left:26px;right:26px;height:3px;background:var(--gold-2);border-radius:2px}
+.dt-photo{flex:0 0 244px;text-align:center}
+.dt-photo img{display:block;width:244px;height:366px;object-fit:cover;object-position:center top;border-radius:10px;background:#c9d1db}
+.dt-photo .en{display:block;margin-top:12px;color:var(--gold-2);font-weight:700;font-size:20px;letter-spacing:.3px}
+.dt-photo .ko{display:block;font-size:14px;font-weight:700;color:#fff}
+.dt-info{flex:1;min-width:0}
+.dt-kicker{color:var(--gold-2);font-weight:700;font-size:16px;margin:0}
+.dt-name{font-size:62px;font-weight:900;line-height:1.1;margin:4px 0 6px;color:#fff;letter-spacing:-1px}
+.dt-name small{font-size:20px;font-weight:700;color:var(--gold-2);margin-left:8px;letter-spacing:0}
+.dt-fields{font-size:15px;color:#d7dbef;margin:0 0 14px;padding-bottom:14px;border-bottom:1px solid var(--gold)}
+.dt-head{font-size:24px;font-weight:700;line-height:1.45;margin:0 0 14px}
+.dt-head em{font-style:normal;color:var(--gold-2)}
+.dt-checks{list-style:none;margin:0 0 12px;padding:0}
+.dt-checks li{position:relative;padding-left:30px;font-size:17px;font-weight:500;line-height:1.75}
+.dt-checks li:before{content:"✓";position:absolute;left:0;top:5px;width:20px;height:20px;border-radius:50%;background:var(--gold-3);color:var(--ink);font-size:13px;font-weight:900;line-height:20px;text-align:center}
+.dt-sns{font-size:14px;color:#c5cae3;margin:0 0 12px}
+.dt-cta{display:block;text-align:center;text-decoration:none;font-weight:900;font-size:19px;color:var(--ink);
+  background:linear-gradient(90deg,var(--gold-3),var(--gold-4));border-radius:8px;padding:10px 12px}
+.dt-cta:hover{filter:brightness(1.05)}
+.dt-foot{max-width:786px;margin:14px auto 0;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px;color:#cfd3ea}
+.dt-foot b{color:#fff;margin-right:6px}
+.dt-foot .g{color:var(--gold-2);font-weight:700}
+.dt-foot a{text-decoration:none}
+
+/* ===== 바로가기 버튼 줄 (네이버 위젯과 같은 모양) ===== */
+.dt-quick{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin:22px auto 8px}
+.dt-q{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;text-decoration:none;min-height:170px;
+  color:#fff;background:linear-gradient(160deg,var(--navy-1),var(--navy-2));border:1px solid var(--gold);border-top:3px solid var(--gold-2);border-radius:10px;padding:12px 8px}
+.dt-q .ic{font-size:34px;line-height:40px}
+.dt-q .t{margin-top:8px;font-size:17px;font-weight:700;line-height:22px}
+.dt-q .s{margin-top:5px;font-size:12px;line-height:16px;color:var(--gold-2)}
+.dt-q .go{margin-top:12px;padding-top:4px;border-top:1px solid var(--gold);font-size:12px;font-weight:700;color:var(--gold-2);min-width:110px}
+.dt-q.gold{color:var(--ink);background:linear-gradient(160deg,var(--gold-4),var(--gold-3));border-color:#b8923f}
+.dt-q.gold .s,.dt-q.gold .go{color:#3a2f10;border-color:#b8923f}
+.dt-stack{display:grid;grid-template-rows:1fr 1fr;gap:4px}
+.dt-stack .dt-q{min-height:83px;padding:6px}
+.dt-stack .dt-q .t{margin-top:0;font-size:16px}
+.dt-stack .dt-q .s{margin-top:2px}
+.dt-q.yt{background:linear-gradient(135deg,#ff2d2d,#a80000);border-top:1px solid var(--gold)}
+.dt-q.ig{background:linear-gradient(45deg,#f7a600,#e1306c 55%,#7b3fc4);border-top:1px solid var(--gold)}
+.dt-q.yt .s,.dt-q.ig .s{color:#fff}
+
+/* ===== 본문 ===== */
+.dt-main{margin:26px auto 40px}
+.section-title{font-size:15px;font-weight:700;color:var(--ink);border-bottom:2px solid var(--ink);padding-bottom:8px;margin:0 0 6px}
+.post-list-item{display:flex;gap:18px;padding:20px 0;border-bottom:1px solid var(--line)}
+.post-list-item .thumb{flex:0 0 160px;height:160px;border-radius:8px;overflow:hidden;background:linear-gradient(160deg,var(--navy-1),var(--navy-2))}
+.post-list-item .thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.post-list-item h2{font-size:20px;line-height:1.45;margin:2px 0 6px}
+.post-list-item h2 a{text-decoration:none;color:#111}
+.post-list-item h2 a:hover{color:var(--navy-1);text-decoration:underline}
+.meta{font-size:13px;color:#888}
+.meta a{color:var(--navy-1);text-decoration:none}
+.snippet{font-size:15px;color:#555;margin:6px 0 0}
+.post-single{padding:10px 0 20px}
+.post-single .cat{font-size:13px;color:var(--navy-1);font-weight:700}
+.post-single h1{font-size:30px;line-height:1.4;margin:6px 0 8px;color:#111}
+.post-single .meta{padding-bottom:16px;border-bottom:1px solid var(--line)}
+.post-body{font-size:17px;line-height:1.9;margin-top:26px}
+.post-body h2{font-size:23px;margin:40px 0 12px;padding-left:12px;border-left:5px solid var(--gold)}
+.post-body h3{font-size:19px;margin:30px 0 10px;color:var(--ink)}
+.post-body blockquote{margin:20px 0;padding:14px 18px;background:#f6f7fb;border-left:4px solid var(--navy-1)}
+.post-body table{border-collapse:collapse;width:100%;font-size:15px}
+.post-body th,.post-body td{border:1px solid #d9dbe6;padding:8px}
+.post-body th{background:#eef0f8}
+.author-box{display:flex;gap:16px;align-items:center;margin:40px 0 10px;padding:18px;border:1px solid var(--gold);border-top:3px solid var(--gold-2);border-radius:10px;background:linear-gradient(160deg,var(--navy-1),var(--navy-2));color:#fff}
+.author-box img{width:84px;height:84px;border-radius:50%;object-fit:cover;flex:0 0 84px}
+.author-box b{color:var(--gold-2)}
+.author-box p{margin:4px 0 0;font-size:14px;line-height:1.6;color:#dfe3f5}
+.author-box a{color:var(--gold-2)}
+.blog-pager{display:flex;justify-content:space-between;margin:24px 0;font-size:15px}
+.blog-pager a{display:inline-block;padding:8px 16px;border:1px solid var(--ink);border-radius:6px;text-decoration:none;color:var(--ink)}
+.blog-pager a:hover{background:var(--ink);color:#fff}
+
+/* ===== 하단 프로필 · 카테고리 (네이버처럼 아래쪽) ===== */
+.dt-bottom{display:grid;grid-template-columns:1fr 1fr 1fr;gap:18px;margin:10px auto 0;padding-top:24px;border-top:1px solid var(--line)}
+.dt-box{border:1px solid var(--line);border-radius:10px;padding:16px;font-size:14px;line-height:1.7}
+.dt-box h3,.dt-box .title{font-size:14px;font-weight:700;color:var(--ink);margin:0 0 10px;padding-bottom:8px;border-bottom:2px solid var(--ink)}
+.dt-box img.pf{width:96px;height:96px;border-radius:50%;object-fit:cover;display:block;margin:0 0 8px}
+.dt-box ul{list-style:none;margin:0;padding:0}
+.dt-box li{padding:4px 0;border-bottom:1px dashed #eee}
+.dt-box li a{text-decoration:none}
+.dt-box li a:hover{color:var(--navy-1);text-decoration:underline}
+.dt-box .cnt{color:#999;font-size:12px;margin-left:4px}
+.dt-box .tel{font-size:22px;font-weight:900;color:var(--ink);text-decoration:none}
+.dt-box .note{color:var(--muted);font-size:13px}
+.dt-box .btn{display:block;margin-top:8px;text-align:center;padding:8px;border-radius:6px;text-decoration:none;font-weight:700;background:linear-gradient(90deg,var(--gold-3),var(--gold-4));color:var(--ink)}
+.dt-box .btn.navy{background:linear-gradient(160deg,var(--navy-1),var(--navy-2));color:#fff}
+.dt-footer{margin-top:30px;background:var(--navy-2);color:#c9cde6;font-size:13px;padding:22px 0;line-height:1.8}
+.dt-footer b{color:#fff}
+.dt-footer a{color:var(--gold-2);text-decoration:none}
+
+/* Blogger 기본 요소 정리 */
+.widget{margin:0}
+.dt-bottom .widget{margin:0}
+#navbar,.navbar{display:none!important}
+
+/* ===== 모바일 ===== */
+@media (max-width:820px){
+  .dt-hero{padding:20px 0 14px}
+  .dt-card{flex-direction:column;gap:14px;padding:22px 16px 16px;margin:0 16px}
+  .dt-photo{display:flex;gap:14px;align-items:center;text-align:left}
+  .dt-photo img{width:110px;height:150px}
+  .dt-name{font-size:44px}
+  .dt-head{font-size:20px}
+  .dt-checks li{font-size:15px}
+  .dt-foot{margin:12px 16px 0;font-size:12px}
+  .dt-quick{grid-template-columns:repeat(2,1fr);gap:10px}
+  .dt-q{min-height:130px}
+  .dt-quick .dt-stack{grid-column:span 2;grid-template-columns:1fr 1fr;grid-template-rows:auto}
+  .dt-bottom{grid-template-columns:1fr}
+  .post-list-item .thumb{flex-basis:96px;height:96px}
+  .post-list-item h2{font-size:17px}
+  .post-single h1{font-size:24px}
+}
+]]></b:skin>
+<script type='application/ld+json'>{"@context":"https://schema.org","@graph":[{"@type":"AccountingService","@id":"https://dalanttax.com/#office","name":"달란트 세무회계","alternateName":["달란트택스","The Dallant Tax","달란트세무회계 한성민세무사 사무소"],"description":"안양 범계역 세무사 사무소. 상속세·증여세, 양도소득세(경정청구), 법인 전략, 사업자 기장. 안양·평촌·과천·군포·의왕 및 전국 상담(유료 예약제).","url":"https://dalanttax.com/","telephone":"+82-31-360-5857","image":"https://cdn.jsdelivr.net/gh/min5854-crypto/dalanttax-homepage@7450cd1e855a2a1e611ba50ce2ba65a8d8190246/blog-assets/hansungmin.jpg","address":{"@type":"PostalAddress","streetAddress":"시민대로 187, 601호 (안양건설타워)","addressLocality":"안양시 동안구","addressRegion":"경기도","addressCountry":"KR"},"areaServed":["안양시","평촌","범계","과천시","군포시","의왕시","대한민국"],"openingHours":"Mo-Fr 09:30-17:30","founder":{"@id":"https://dalanttax.com/#hansungmin"},"sameAs":["https://blog.naver.com/dallanttax","https://www.youtube.com/channel/UCnbEZv6ihEmJuLdnInGvC-Q","https://www.instagram.com/nopaytax_kr/","https://pf.kakao.com/_kgxosb","https://anyangsemusa.blogspot.com/"]},{"@type":"Person","@id":"https://dalanttax.com/#hansungmin","name":"한성민","jobTitle":"세무사, 달란트 세무회계 대표","worksFor":{"@id":"https://dalanttax.com/#office"},"knowsAbout":["상속세","증여세","양도소득세","경정청구","법인세","법인전환","기장","종합소득세","부가가치세"],"sameAs":["https://blog.naver.com/dallanttax","https://www.youtube.com/channel/UCnbEZv6ihEmJuLdnInGvC-Q","https://www.instagram.com/nopaytax_kr/"]}]}</script>
+</head>
+<body>
+
+<!-- ===== 헤더 ===== -->
+<header class='dt-hero'>
+  <div class='dt-card'>
+    <div class='dt-photo'>
+      <img alt='안양 세무사 한성민 (달란트 세무회계 대표)' height='366' src='https://cdn.jsdelivr.net/gh/min5854-crypto/dalanttax-homepage@7450cd1e855a2a1e611ba50ce2ba65a8d8190246/blog-assets/hansungmin.jpg' width='244'/>
+      <div>
+        <span class='en'>The Dallant Tax</span>
+        <span class='ko'>달란트 세무회계</span>
+      </div>
+    </div>
+    <div class='dt-info'>
+      <p class='dt-kicker'>8년차 세무사 · 달란트 세무회계 대표</p>
+      <b:if cond='data:view.isHomepage'>
+        <h1 class='dt-name'>한성민<small>안양 세무사</small></h1>
+      <b:else/>
+        <div class='dt-name'><a expr:href='data:blog.homepageUrl' style='text-decoration:none'>한성민</a><small>안양 세무사</small></div>
+      </b:if>
+      <p class='dt-fields'>법인·개인 상속/증여 설계 · 양도소득세 경정청구 · 기장</p>
+      <p class='dt-head'>사업자 기장부터 상속·양도세까지,<br/><em>안양 범계역에서 전국 어디서든</em> 맡겨주세요.</p>
+      <ul class='dt-checks'>
+        <li>국세청 영세납세자지원단</li>
+        <li>동안양세무서 재산상담위원</li>
+        <li>안양시 마을세무사</li>
+        <li>신승세무법인 본사(강남역) 출신</li>
+      </ul>
+      <p class='dt-sns'>안낼세금 유튜브 · nopaytax_kr 인스타그램 운영</p>
+      <a class='dt-cta' href='https://pf.kakao.com/_kgxosb' rel='noopener' target='_blank'>현재 상황을 카카오톡으로 남겨주세요</a>
+    </div>
+  </div>
+  <div class='dt-foot'>
+    <span><b>달란트세무사</b>안양시 동안구 시민대로 187, 601호 (안양건설타워) | <a href='tel:031-360-5857'>031-360-5857</a></span>
+    <span><span class='g'>달란트 택스</span>는 내 가족이라고 생각하고 관리해드립니다.</span>
+  </div>
+</header>
+
+<div class='wrap'>
+  <!-- ===== 바로가기 버튼 ===== -->
+  <nav aria-label='바로가기' class='dt-quick'>
+    <a class='dt-q' expr:href='data:blog.homepageUrl + &quot;search/label/상속·증여세&quot;'><span class='ic'>🏠</span><span class='t'>상속·증여세</span><span class='s'>절세 전략 · 신고 가이드</span><span class='go'>바로가기 ›</span></a>
+    <a class='dt-q' expr:href='data:blog.homepageUrl + &quot;search/label/양도소득세&quot;'><span class='ic'>🏢</span><span class='t'>양도소득세</span><span class='s'>경정청구 · 비과세 사례</span><span class='go'>바로가기 ›</span></a>
+    <div class='dt-stack'>
+      <a class='dt-q' expr:href='data:blog.homepageUrl + &quot;search/label/법인전략&quot;'><span class='t'>💼 법인전략</span><span class='s'>법인전환 · 절세 · 자금 전략</span></a>
+      <a class='dt-q' expr:href='data:blog.homepageUrl + &quot;search/label/사업자 세금&quot;'><span class='t'>🧾 사업자 세금</span><span class='s'>기장 · 종합소득세 노하우</span></a>
+    </div>
+    <a class='dt-q gold' href='https://pf.kakao.com/_kgxosb' rel='noopener' target='_blank'><span class='ic'>💬</span><span class='t'>대표세무사 문의</span><span class='s'>유료 예약제 · 문의 남겨주세요</span><span class='go'>카카오톡 채널 ›</span></a>
+    <div class='dt-stack'>
+      <a class='dt-q yt' href='https://www.youtube.com/channel/UCnbEZv6ihEmJuLdnInGvC-Q' rel='noopener' target='_blank'><span class='t'>▶ 안낼세금 유튜브</span><span class='s'>영상 보러가기</span></a>
+      <a class='dt-q ig' href='https://www.instagram.com/nopaytax_kr/' rel='noopener' target='_blank'><span class='t'>◯ 인스타그램</span><span class='s'>@nopaytax_kr</span></a>
+    </div>
+  </nav>
+
+  <!-- ===== 글 ===== -->
+  <main class='dt-main'>
+    <b:section class='main' id='main' maxwidgets='1' showaddelement='no'>
+      <b:widget id='Blog1' locked='true' title='블로그 글' type='Blog' version='2' visible='true'>
+        <b:widget-settings>
+          <b:widget-setting name='showDateHeader'>false</b:widget-setting>
+          <b:widget-setting name='commentLabel'>댓글</b:widget-setting>
+          <b:widget-setting name='showShareButtons'>false</b:widget-setting>
+          <b:widget-setting name='authorLabel'>작성자</b:widget-setting>
+          <b:widget-setting name='showAuthorProfile'>false</b:widget-setting>
+          <b:widget-setting name='showTimestamp'>true</b:widget-setting>
+          <b:widget-setting name='timestampLabel'/>
+          <b:widget-setting name='showLabels'>true</b:widget-setting>
+          <b:widget-setting name='showComments'>true</b:widget-setting>
+          <b:widget-setting name='postLabelsLabel'>카테고리</b:widget-setting>
+        </b:widget-settings>
+        <b:includable id='main'>
+          <b:if cond='data:view.isSingleItem'>
+            <b:loop values='data:posts' var='post'>
+              <article class='post-single'>
+                <b:if cond='data:post.labels'><div class='cat'><b:loop index='i' values='data:post.labels' var='label'><b:if cond='data:i != 0'> · </b:if><a expr:href='data:label.url' style='text-decoration:none'><data:label.name/></a></b:loop></div></b:if>
+                <h1><data:post.title/></h1>
+                <div class='meta'>한성민 세무사 · <time expr:datetime='data:post.date.iso8601'><data:post.date/></time></div>
+                <div class='post-body'><data:post.body/></div>
+                <div class='author-box'>
+                  <img alt='한성민 세무사' src='https://cdn.jsdelivr.net/gh/min5854-crypto/dalanttax-homepage@7450cd1e855a2a1e611ba50ce2ba65a8d8190246/blog-assets/hansungmin-sq.jpg'/>
+                  <div><b>한성민 세무사</b> · 달란트 세무회계 대표 (안양 범계역)
+                    <p>상속·증여, 양도소득세 경정청구, 법인 전략, 사업자 기장을 맡고 있습니다. 상담은 유료 예약제로 운영하니 문의 남겨주세요. ☎ <a href='tel:031-360-5857'>031-360-5857</a> · <a href='https://pf.kakao.com/_kgxosb' rel='noopener' target='_blank'>카카오톡 채널</a></p>
+                  </div>
+                </div>
+              </article>
+              <b:if cond='data:post.allowComments'>
+                <b:include data='post' name='commentPicker'/>
+              </b:if>
+            </b:loop>
+          <b:else/>
+            <h2 class='section-title'>
+              <b:if cond='data:view.search.label'><data:view.search.label/> 글 목록<b:elseif cond='data:view.isSearch'/>검색 결과<b:else/>최신 글</b:if>
+            </h2>
+            <b:if cond='data:posts.empty'>
+              <p style='padding:30px 0;color:#888'>아직 글이 없습니다. 곧 세금 정보를 올려 드릴게요.</p>
+            </b:if>
+            <b:loop values='data:posts' var='post'>
+              <article class='post-list-item'>
+                <a class='thumb' expr:href='data:post.url' expr:aria-label='data:post.title'>
+                  <b:if cond='data:post.featuredImage'>
+                    <img expr:alt='data:post.title' expr:src='resizeImage(data:post.featuredImage, 320, &quot;1:1&quot;)' loading='lazy'/>
+                  </b:if>
+                </a>
+                <div>
+                  <h2><a expr:href='data:post.url'><data:post.title/></a></h2>
+                  <div class='meta'>
+                    <b:if cond='data:post.labels'><b:loop index='i' values='data:post.labels' var='label'><b:if cond='data:i != 0'> · </b:if><a expr:href='data:label.url'><data:label.name/></a></b:loop> · </b:if>
+                    <time expr:datetime='data:post.date.iso8601'><data:post.date/></time>
+                  </div>
+                  <p class='snippet'><data:post.snippets.short/></p>
+                </div>
+              </article>
+            </b:loop>
+          </b:if>
+          <div class='blog-pager'>
+            <span><b:if cond='data:newerPageUrl'><a expr:href='data:newerPageUrl'>‹ 최신 글</a></b:if></span>
+            <span><b:if cond='data:olderPageUrl'><a expr:href='data:olderPageUrl'>이전 글 ›</a></b:if></span>
+          </div>
+        </b:includable>
+        <b:includable id='commentPicker' var='post'>
+          <b:if cond='data:post.commentSource == 1'>
+            <b:include data='post' name='threadedComments'/>
+          <b:else/>
+            <b:include data='post' name='comments'/>
+          </b:if>
+        </b:includable>
+      </b:widget>
+    </b:section>
+
+    <!-- ===== 하단: 프로필 · 카테고리 · 문의 ===== -->
+    <div class='dt-bottom'>
+      <div class='dt-box'>
+        <div class='title'>프로필</div>
+        <img alt='한성민 세무사' class='pf' src='https://cdn.jsdelivr.net/gh/min5854-crypto/dalanttax-homepage@7450cd1e855a2a1e611ba50ce2ba65a8d8190246/blog-assets/hansungmin-sq.jpg'/>
+        <b>한성민 세무사</b> · 달란트 세무회계 대표<br/>
+        안양 범계역에서 8년째 세무 일을 하고 있습니다. 강남 대형 세무법인부터 개업까지 3,000건 넘는 신고와 세무 상담을 맡아 왔습니다. 프리랜서·개발자·인플루언서·온라인 셀러, 음식점·카페 사장님부터 상속·증여를 앞둔 가족까지 함께합니다.
+      </div>
+      <b:section class='dt-box' id='labels' maxwidgets='1' showaddelement='yes'>
+        <b:widget id='Label1' locked='false' title='카테고리' type='Label' version='2' visible='true'>
+          <b:widget-settings>
+            <b:widget-setting name='sorting'>ALPHA</b:widget-setting>
+            <b:widget-setting name='display'>LIST</b:widget-setting>
+            <b:widget-setting name='selectedLabelsList'/>
+            <b:widget-setting name='showType'>ALL</b:widget-setting>
+            <b:widget-setting name='showFreqNumbers'>true</b:widget-setting>
+          </b:widget-settings>
+          <b:includable id='main'>
+            <h3>카테고리</h3>
+            <ul>
+              <li><a expr:href='data:blog.homepageUrl'>전체보기</a></li>
+              <b:loop values='data:labels' var='label'>
+                <li><a expr:href='data:label.url'><data:label.name/></a><span class='cnt'>(<data:label.count/>)</span></li>
+              </b:loop>
+            </ul>
+          </b:includable>
+        </b:widget>
+      </b:section>
+      <div class='dt-box'>
+        <div class='title'>문의</div>
+        <a class='tel' href='tel:031-360-5857'>031-360-5857</a><br/>
+        <span class='note'>평일 09:30–17:30 · 상담은 유료 예약제입니다. 문의 남겨주세요.</span>
+        <a class='btn' href='https://pf.kakao.com/_kgxosb' rel='noopener' target='_blank'>카카오톡 채널 '달란트택스'</a>
+        <a class='btn navy' href='https://dalanttax.com/' rel='noopener' target='_blank'>달란트 세무회계 홈페이지</a>
+        <a class='btn navy' href='https://blog.naver.com/dallanttax' rel='noopener' target='_blank'>네이버 블로그 (전체 글 510편+)</a>
+      </div>
+    </div>
+  </main>
+</div>
+
+<footer class='dt-footer'>
+  <div class='wrap'>
+    <b>달란트 세무회계</b> · 대표 세무사 한성민 · 경기도 안양시 동안구 시민대로 187, 601호 (안양건설타워, 범계역)<br/>
+    대표번호 <a href='tel:031-360-5857'>031-360-5857</a> · 상담은 유료 예약제로 운영합니다 · <a href='https://dalanttax.com/'>dalanttax.com</a> · <a href='https://blog.naver.com/dallanttax'>네이버 블로그</a> · <a href='https://www.youtube.com/channel/UCnbEZv6ihEmJuLdnInGvC-Q'>유튜브 안낼세금</a> · <a href='https://pf.kakao.com/_kgxosb'>카카오톡 채널</a><br/>
+    이 블로그의 글은 일반적인 세무 정보이며, 개별 사안은 사실관계에 따라 달라질 수 있습니다.
+  </div>
+</footer>
+</body>
+</html>
