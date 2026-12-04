@@ -6,6 +6,7 @@
 <meta name="claude:viewport-fit-sides" content="cover">
 <title>달란트세무회계 안양세무사</title>
 <meta name="description" content="달란트세무회계(달란트택스)는 한성민 세무사가 운영하는 안양 범계역 세무사무소입니다. 기장, 종합소득세, 양도소득세, 상속·증여세를 다룹니다. 경기 안양시 동안구 시민대로 187 601호, 031-360-5857.">
+<link rel="preload" as="image" href="https://images.unsplash.com/photo-1668524077226-64950542bb26?w=2400&q=75&auto=format&fit=crop">
 <link rel="canonical" href="https://dalanttax.com/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="달란트세무회계 | 안양 범계역 한성민 세무사">
@@ -49,10 +50,10 @@
 <style>
 /* VOICE work, a trusted local professional
    IDEA a tax office's printed signboard and ruled ledger: name plate, then a clean ruled index of services and answers
-   PICTURE an illustrated street scene at Beomgye station: the office building with the 6th-floor window lit, station exit 1 beside it
+   PICTURE a real night-city photo (Unsplash) behind the hero, darkened on the text side
    COLOUR stone ground, black ink, brick red accent, white panels; night is warm charcoal
    TYPE Gowun Batang 700 for titles + Noto Sans KR
-   LAYOUT laptop: title and key facts left, scene right; phone: title, scene, facts */
+   LAYOUT laptop: title and key facts left over the photo; phone: photo strip on top, text below */
 :root{color-scheme:light dark;--bg:light-dark(#e7e4df,#171513);--panel:light-dark(#ffffff,#211e1b);--ink:light-dark(#141414,#efebe5);--soft:light-dark(#55504a,#b5aea5);--rule:light-dark(#c9c3ba,#3a352f);--brick:light-dark(#c8371e,#ef6a4f);--sky1:light-dark(#d8d3cb,#24201c);--sky2:light-dark(#efece7,#2d2823);--bld:light-dark(#8f877c,#4a443d);--bld2:light-dark(#6f685f,#3a352f);--win:light-dark(#e9e5de,#2b2723);--lit:light-dark(#ffd36b,#ffcc55)}
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
@@ -132,6 +133,21 @@ h2{font-size:clamp(28px,3.4vw,38px);margin-bottom:22px}
 footer{border-top:2px solid var(--ink);font-size:14px;color:var(--soft)}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 @media(max-width:600px){.hero .lead{font-size:16px}.fig{min-height:260px}}
+
+/* hero: night city photo by Minku Kang on Unsplash (Unsplash License) https://unsplash.com/photos/rLUZ8ii2LVQ */
+header{background:#0b1020;color:#fff}
+header nav ul a{color:#cfd5e6}
+header nav ul a:hover{color:#ffd36b}
+.city{position:relative;color:#fff;background:#0b1020 url(https://images.unsplash.com/photo-1668524077226-64950542bb26?w=2400&q=75&auto=format&fit=crop) center 40%/cover no-repeat;isolation:isolate}
+.city::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(6,10,24,.9) 0%,rgba(6,10,24,.72) 40%,rgba(6,10,24,.2) 70%,rgba(6,10,24,.05) 100%)}
+.city .hero{min-height:min(660px,80vh);align-content:center}
+.city .hero h1{color:#fff}
+.city .hero .lead{color:#d8deeb}
+.city .facts{border-top-color:#fff;border-bottom-color:rgba(255,255,255,.3)}
+.city .facts dt{color:#ffd36b}
+.city .facts a{color:#fff}
+.city .btn:not(.main){border-color:#fff;color:#fff}
+@media(max-width:879px){.city{padding-top:240px;background-position:60% 0;background-size:auto 520px}.city::before{background:linear-gradient(180deg,rgba(6,10,24,0) 0,rgba(6,10,24,.1) 160px,rgba(6,10,24,.95) 300px,#0b1020 100%)}.city .hero{min-height:0}}
 </style>
 </head>
 <body>
@@ -142,7 +158,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
  </nav>
 </header>
 <main id="top">
-<section class="band">
+<section class="band city">
  <div class="wrap hero">
   <div>
    <h1>안양 범계역 세무사,<br>달란트세무회계</h1>
@@ -159,7 +175,6 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
     <a class="btn" href="tel:031-360-5857">031-360-5857</a>
    </div>
   </div>
-  <div class="fig" id="scene" role="img" aria-label="범계역 1번 출구 옆 시민대로 187 건물 6층에 불이 켜진 달란트세무회계 사무실 그림"></div>
  </div>
 </section>
 
@@ -266,43 +281,5 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
   <span>© 2026 달란트세무회계</span>
  </div>
 </footer>
-<script>
-{
-const s=document.getElementById('scene');
-const draw=()=>{
- const W=s.clientWidth,H=s.clientHeight,g=H*0.86;
- const bx=W*0.30,bw=Math.min(W*0.34,240),floors=9,fh=(g-H*0.12)/floors,top=g-fh*floors;
- let win='';
- for(let f=0;f<floors;f++){
-  const y=g-fh*(f+1)+fh*0.22,lit=f===5;
-  for(let c=0;c<4;c++){
-   const x=bx+bw*0.08+c*(bw*0.84/4);
-   win+=`<rect x="${x}" y="${y}" width="${bw*0.84/4-6}" height="${fh*0.56}" rx="2" fill="${lit?'var(--lit)':'var(--win)'}"/>`;
-  }
- }
- const ly=g-fh*6+fh*0.5;
- let bg='';let seed=7;
- for(let i=0;i<8;i++){seed=seed*16807%2147483647;const h=H*0.25+(seed%1000)/1000*H*0.35,x=i*W/7-20;bg+=`<rect x="${x}" y="${g-h}" width="${W/8}" height="${h}" fill="var(--bld)" opacity=".35"/>`;}
- const sx=Math.min(bx+bw+W*0.08,W-108);
- s.innerHTML=`<svg viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg">
- <defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--sky1)"/><stop offset="1" stop-color="var(--sky2)"/></linearGradient></defs>
- <rect width="${W}" height="${H}" fill="url(#sk)"/>
- ${bg}
- <rect x="${bx}" y="${top}" width="${bw}" height="${g-top}" fill="var(--bld2)"/>
- <rect x="${bx}" y="${top}" width="${bw*0.12}" height="${g-top}" fill="var(--ink)" opacity=".12"/>
- ${win}
- <line x1="${bx+bw}" y1="${ly}" x2="${Math.min(W-12,bx+bw+80)}" y2="${ly}" stroke="var(--brick)" stroke-width="2"/>
- <text x="${bx+bw+8}" y="${ly-8}" text-anchor="start" font-size="14" font-weight="700" fill="var(--brick)" style="paint-order:stroke;stroke:var(--sky2);stroke-width:4px">6층 601호</text>
- <rect x="${sx}" y="${g-34}" width="96" height="34" fill="var(--panel)" stroke="var(--ink)" stroke-width="1.5"/>
- <circle cx="${sx+18}" cy="${g-17}" r="10" fill="#1aa0dc"/><text x="${sx+18}" y="${g-12}" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">4</text>
- <text x="${sx+34}" y="${g-12}" font-size="14" font-weight="700" fill="var(--ink)">범계 1</text>
- <rect x="0" y="${g}" width="${W}" height="${H-g}" fill="var(--bld)"/>
- <rect x="0" y="${g+(H-g)*0.22}" width="${W}" height="3" fill="var(--sky2)" opacity=".7"/>
- <text x="${bx+bw/2}" y="${g+(H-g)*0.78}" text-anchor="middle" font-size="14" font-weight="700" fill="var(--sky2)">시민대로 187</text>
- </svg>`;
-};
-const ro=new ResizeObserver(draw);ro.observe(s);
-}
-</script>
 </body>
 </html>
