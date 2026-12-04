@@ -234,7 +234,7 @@ const draw=()=>{
  const ly=g-fh*6+fh*0.5;
  let bg='';let seed=7;
  for(let i=0;i<8;i++){seed=seed*16807%2147483647;const h=H*0.25+(seed%1000)/1000*H*0.35,x=i*W/7-20;bg+=`<rect x="${x}" y="${g-h}" width="${W/8}" height="${h}" fill="var(--bld)" opacity=".35"/>`;}
- const sx=bx+bw+W*0.08;
+ const sx=Math.min(bx+bw+W*0.08,W-108);
  s.innerHTML=`<svg viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg">
  <defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--sky1)"/><stop offset="1" stop-color="var(--sky2)"/></linearGradient></defs>
  <rect width="${W}" height="${H}" fill="url(#sk)"/>
@@ -244,11 +244,11 @@ const draw=()=>{
  ${win}
  <line x1="${bx+bw}" y1="${ly}" x2="${Math.min(W-12,bx+bw+80)}" y2="${ly}" stroke="var(--brick)" stroke-width="2"/>
  <text x="${bx+bw+8}" y="${ly-8}" text-anchor="start" font-size="14" font-weight="700" fill="var(--brick)" style="paint-order:stroke;stroke:var(--sky2);stroke-width:4px">6층 601호</text>
- <rect x="${sx}" y="${g-34}" width="${Math.min(110,W*0.2)}" height="34" fill="var(--panel)" stroke="var(--ink)" stroke-width="1.5"/>
+ <rect x="${sx}" y="${g-34}" width="96" height="34" fill="var(--panel)" stroke="var(--ink)" stroke-width="1.5"/>
  <circle cx="${sx+18}" cy="${g-17}" r="10" fill="#1aa0dc"/><text x="${sx+18}" y="${g-12}" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">4</text>
  <text x="${sx+34}" y="${g-12}" font-size="14" font-weight="700" fill="var(--ink)">범계 1</text>
  <rect x="0" y="${g}" width="${W}" height="${H-g}" fill="var(--bld)"/>
- <rect x="0" y="${g+(H-g)*0.45}" width="${W}" height="3" fill="var(--sky2)" opacity=".7"/>
+ <rect x="0" y="${g+(H-g)*0.22}" width="${W}" height="3" fill="var(--sky2)" opacity=".7"/>
  <text x="${bx+bw/2}" y="${g+(H-g)*0.78}" text-anchor="middle" font-size="14" font-weight="700" fill="var(--sky2)">시민대로 187</text>
  </svg>`;
 };
