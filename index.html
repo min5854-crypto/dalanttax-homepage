@@ -242,8 +242,8 @@ const draw=()=>{
  <rect x="${bx}" y="${top}" width="${bw}" height="${g-top}" fill="var(--bld2)"/>
  <rect x="${bx}" y="${top}" width="${bw*0.12}" height="${g-top}" fill="var(--ink)" opacity=".12"/>
  ${win}
- <line x1="${bx+bw}" y1="${ly}" x2="${Math.min(W-12,bx+bw+W*0.1)}" y2="${ly}" stroke="var(--brick)" stroke-width="2"/>
- <text x="${Math.min(W-12,bx+bw+W*0.1)}" y="${ly-8}" text-anchor="end" font-size="14" font-weight="700" fill="var(--brick)" style="paint-order:stroke;stroke:var(--sky2);stroke-width:4px">6층 601호</text>
+ <line x1="${bx+bw}" y1="${ly}" x2="${Math.min(W-12,bx+bw+80)}" y2="${ly}" stroke="var(--brick)" stroke-width="2"/>
+ <text x="${bx+bw+8}" y="${ly-8}" text-anchor="start" font-size="14" font-weight="700" fill="var(--brick)" style="paint-order:stroke;stroke:var(--sky2);stroke-width:4px">6층 601호</text>
  <rect x="${sx}" y="${g-34}" width="${Math.min(110,W*0.2)}" height="34" fill="var(--panel)" stroke="var(--ink)" stroke-width="1.5"/>
  <circle cx="${sx+18}" cy="${g-17}" r="10" fill="#1aa0dc"/><text x="${sx+18}" y="${g-12}" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">4</text>
  <text x="${sx+34}" y="${g-12}" font-size="14" font-weight="700" fill="var(--ink)">범계 1</text>
