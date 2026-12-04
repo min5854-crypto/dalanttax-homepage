@@ -26,11 +26,11 @@
    "telephone":"+82-31-360-5857",
    "address":{"@type":"PostalAddress","streetAddress":"시민대로 187 601호","addressLocality":"안양시 동안구","addressRegion":"경기도","addressCountry":"KR"},
    "openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"09:00","closes":"17:30"}],
-   "areaServed":["안양시 동안구","안양시 만안구","평촌","범계","인덕원","과천","군포","의왕","대한민국"],
-   "knowsAbout":["기장대행","종합소득세","부가가치세","양도소득세","상속세","증여세","법인세"],
+   "areaServed":["안양시 동안구","안양시 만안구","평촌","범계","인덕원","과천","군포","의왕","부산","울산","제주","대한민국","해외 거주 고객"],
+   "knowsAbout":["법인사업자 컨설팅","가족 상속·증여 설계","기장대행","종합소득세","부가가치세","양도소득세","상속세","증여세","법인세"],
    "founder":{"@id":"https://dalanttax.com/#hsm"},
    "sameAs":["https://blog.naver.com/dallanttax","https://blog.naver.com/taxsavinglife","https://www.youtube.com/@안낼세금","https://www.instagram.com/nopaytax_kr/","https://pf.kakao.com/_kgxosb"]},
-  {"@type":"Person","@id":"https://dalanttax.com/#hsm","name":"한성민","jobTitle":"세무사","worksFor":{"@id":"https://dalanttax.com/#office"},
+  {"@type":"Person","@id":"https://dalanttax.com/#hsm","name":"한성민","jobTitle":"세무사","image":"https://dalanttax.com/img/hansungmin.jpg","worksFor":{"@id":"https://dalanttax.com/#office"},
    "alumniOf":"창원대학교 세무학과",
    "description":"안양시 마을세무사, 동안양세무서 재산상담위원(2022), 신승세무법인 출신. 유튜브 안낼세금 운영.",
    "sameAs":["https://www.youtube.com/@안낼세금","https://www.instagram.com/nopaytax_kr/"]},
@@ -41,7 +41,7 @@
    {"@type":"Question","name":"상속세 신고기한은 언제까지인가요?","acceptedAnswer":{"@type":"Answer","text":"상속개시일(사망일)이 속하는 달의 말일부터 6개월 이내입니다. 기한 내에 신고하면 신고세액공제 3%를 받을 수 있습니다."}},
    {"@type":"Question","name":"증여세 신고기한은 언제까지인가요?","acceptedAnswer":{"@type":"Answer","text":"증여일이 속하는 달의 말일부터 3개월 이내입니다."}},
    {"@type":"Question","name":"개인사업자 종합소득세는 언제 신고하나요?","acceptedAnswer":{"@type":"Answer","text":"매년 5월 1일부터 5월 31일까지 전년도 소득을 신고합니다. 성실신고확인 대상자는 6월 30일까지입니다."}},
-   {"@type":"Question","name":"안양 말고 다른 지역도 맡기나요?","acceptedAnswer":{"@type":"Answer","text":"기장과 사업자 세무는 안양·평촌·과천·군포·의왕 지역을 주로 맡고, 상속세·증여세는 전국 의뢰를 받습니다."}}
+   {"@type":"Question","name":"안양 말고 다른 지역도 맡기나요?","acceptedAnswer":{"@type":"Answer","text":"제주, 부산, 울산은 물론 해외에 계신 고객님들도 여러 해째 맡기고 계십니다. 카카오톡과 전화로 소통하고 자료는 온라인으로 주고받기 때문에 거리는 문제가 되지 않습니다. 세무사가 가까이 있는지보다 소통이 잘 되고 내 상황에 맞게 처리해 주는지가 더 중요합니다."}}
   ]}
  ]
 }
@@ -82,7 +82,16 @@ nav ul a:hover{color:var(--brick)}
 .fig{position:relative;min-height:360px;border-radius:6px;overflow:hidden;background:var(--sky2)}
 .fig>svg{position:absolute;inset:0;width:100%;height:100%}
 h2{font-size:clamp(28px,3.4vw,38px);margin-bottom:22px}
-.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:0;border-top:2px solid var(--ink)}
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:0;border-top:1px solid var(--rule)}
+.routes{display:grid;gap:16px;margin-bottom:8px}
+@media(min-width:760px){.routes{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.route{background:var(--bg);border-top:4px solid var(--brick);padding:24px 24px 26px;border-radius:4px}
+.route .tag{color:var(--brick);font-weight:700;font-size:14px}
+.route h3{font-size:clamp(24px,2.6vw,30px);margin:4px 0 10px}
+.route .hook{font-weight:700;font-size:18px;margin:0 0 10px;color:var(--ink)}
+.route p{margin:0;color:var(--soft)}
+.svc .hook{color:var(--ink);font-weight:700;margin:0 0 6px}
+.sub{font-size:15px;color:var(--soft);margin:22px 0 4px;font-weight:700}
 .svc div{padding:20px 20px 22px 0;border-bottom:1px solid var(--rule)}
 .svc h3{font-size:22px;margin-bottom:6px}
 .svc p{margin:0;color:var(--soft)}
@@ -90,12 +99,28 @@ h2{font-size:clamp(28px,3.4vw,38px);margin-bottom:22px}
 .panel{background:var(--panel)}
 .two{display:grid;gap:36px}
 @media(min-width:880px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.bio .who{display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr);gap:20px;align-items:start;margin-bottom:18px}
+.bio .who img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;object-position:top;border-radius:4px;display:block}
+.bio .who p{margin:0}
 .bio ul{margin:0;padding-left:1.1em}
 .bio li{margin-bottom:6px}
 .chan{display:grid;gap:10px}
-.chan a{display:flex;justify-content:space-between;gap:12px;padding:14px 0;border-bottom:1px solid var(--rule);text-decoration:none}
-.chan a span:last-child{color:var(--soft);overflow-wrap:anywhere;text-align:right}
-.chan a:hover span:first-child{color:var(--brick)}
+.chan .row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--rule)}
+.chan .row b{display:block;font-weight:700}
+.chan .row small{color:var(--soft);font-size:14px}
+.go{flex:none;display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:4px;font-weight:700;font-size:14px;text-decoration:none;color:#fff;white-space:nowrap}
+.go:hover{filter:brightness(1.1)}
+.go.yt{background:#e62117}.go.ig{background:#c13584}.go.nb{background:#03a94f}.go.kk{background:#fee500;color:#191919}
+.tint{background:color-mix(in srgb,var(--brick) 9%,var(--bg))}
+.far{display:grid;gap:28px;align-items:center}
+@media(min-width:880px){.far{grid-template-columns:minmax(0,6fr) minmax(0,5fr)}}
+.far .lead{font-size:18px;margin:0 0 14px}
+.far ul{margin:0;padding:0;list-style:none;display:grid;gap:12px}
+.far li{padding-left:22px;position:relative}
+.far li::before{content:"";position:absolute;left:0;top:.6em;width:10px;height:10px;background:var(--brick);border-radius:2px}
+.places{display:flex;flex-wrap:wrap;gap:8px}
+.places span{border:1.5px solid var(--ink);border-radius:999px;padding:6px 14px;font-weight:700;background:var(--panel)}
+.places span.far-away{background:var(--brick);border-color:var(--brick);color:#fff}
 .faq details{border-bottom:1px solid var(--rule);padding:16px 0}
 .faq details:first-of-type{border-top:2px solid var(--ink)}
 .faq summary{cursor:pointer;font-weight:700;font-size:18px;list-style:none;display:flex;justify-content:space-between;gap:16px}
@@ -113,7 +138,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 <header>
  <nav class="band wrap" aria-label="주요 메뉴">
   <a class="logo" href="#top">달란트세무회계</a>
-  <ul><li><a href="#services">업무</a></li><li><a href="#about">세무사 소개</a></li><li><a href="#faq">자주 묻는 질문</a></li><li><a href="#visit">오시는 길</a></li></ul>
+  <ul><li><a href="#services">업무</a></li><li><a href="#nationwide">전국 상담</a></li><li><a href="#about">세무사 소개</a></li><li><a href="#faq">자주 묻는 질문</a></li><li><a href="#visit">오시는 길</a></li></ul>
  </nav>
 </header>
 <main id="top">
@@ -141,11 +166,32 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 <section class="band panel" id="services">
  <div class="wrap">
   <h2>맡고 있는 업무</h2>
+  <div class="routes">
+   <div class="route"><span class="tag">대표 업무 1</span><h3>법인사업자 컨설팅</h3><p class="hook">법인은 구조를 어떻게 짜느냐에 따라 매년 내는 세금이 달라집니다.</p><p>개인사업자의 법인 전환, 대표 급여·배당 설계, 가지급금 정리, 법인세 신고까지 한 번에 봅니다.</p></div>
+   <div class="route"><span class="tag">대표 업무 2</span><h3><a href="/anyang-sangsok/">가족 상속·증여 설계</a></h3><p class="hook">상속세, 누가 맡느냐에 따라 세금이 확 달라집니다.</p><p>상속세 신고, 10년 단위 사전증여 계획, 가족 간 자금 이체 검토를 전국 단위로 맡습니다.</p></div>
+  </div>
+  <p class="sub">함께 맡는 업무</p>
   <div class="svc">
-   <div><span class="tag">사업자</span><h3><a href="/anyang-gijang/">기장·부가가치세</a></h3><p>안양·평촌 개인사업자와 법인의 장부 작성, 부가세 신고, 원천세 관리를 맡습니다.</p></div>
-   <div><span class="tag">매년 5월</span><h3><a href="/anyang-gijang/">종합소득세</a></h3><p>사업소득, 프리랜서, 임대소득 신고와 성실신고확인을 진행합니다.</p></div>
-   <div><span class="tag">부동산</span><h3><a href="/anyang-yangdo/">양도소득세</a></h3><p>동안구·만안구 조정대상지역 차이, 1세대 1주택 비과세, 일시적 2주택을 따져 드립니다.</p></div>
-   <div><span class="tag">가족 자산</span><h3><a href="/anyang-sangsok/">상속세·증여세</a></h3><p>상속세 신고, 사전증여 설계, 가족 간 자금 이체 검토를 전국 단위로 맡습니다.</p></div>
+   <div><span class="tag">사업자</span><h3><a href="/anyang-gijang/">기장·부가가치세</a></h3><p class="hook">장부를 맡기는 순간부터 절세가 시작됩니다.</p><p>안양·평촌 개인사업자와 법인의 장부 작성, 부가세 신고, 원천세 관리를 맡습니다.</p></div>
+   <div><span class="tag">매년 5월</span><h3><a href="/anyang-gijang/">종합소득세</a></h3><p class="hook">같은 소득도 경비를 어떻게 잡느냐에 따라 세금이 달라집니다.</p><p>사업소득, 프리랜서, 임대소득 신고와 성실신고확인을 진행합니다.</p></div>
+   <div><span class="tag">부동산</span><h3><a href="/anyang-yangdo/">양도소득세</a></h3><p class="hook">파는 시점과 순서만 바꿔도 세금이 달라집니다.</p><p>동안구·만안구 조정대상지역 차이, 1세대 1주택 비과세, 일시적 2주택을 따져 드립니다.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="band tint" id="nationwide">
+ <div class="wrap far">
+  <div>
+   <h2>제주부터 부산·울산,<br>해외에서도 맡기십니다</h2>
+   <p class="lead">세무사가 가까이 있는지보다, 내 말을 잘 듣고 나에게 맞게 처리해 주는지가 더 중요합니다.</p>
+   <ul>
+    <li>제주, 부산, 울산은 물론 해외에 계신 고객님들도 여러 해째 편하게 맡기고 계십니다.</li>
+    <li>카카오톡과 전화로 바로 소통하고, 자료는 온라인으로 주고받아 사무실에 오지 않으셔도 됩니다.</li>
+    <li>한성민 세무사가 직접 상황을 듣고, 고객님 사정에 맞춘 방법으로 처리합니다.</li>
+   </ul>
+  </div>
+  <div class="places" aria-label="고객이 계신 지역">
+   <span>안양</span><span>평촌</span><span>과천</span><span>군포</span><span>의왕</span><span>부산</span><span>울산</span><span>제주</span><span class="far-away">해외</span>
   </div>
  </div>
 </section>
@@ -154,7 +200,10 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
  <div class="wrap two">
   <div class="bio">
    <h2>한성민 세무사</h2>
-   <p>세금을 미리 알고 덜 내도록 돕는 것을 일로 삼고 있습니다. 유튜브 '안낼세금'과 인스타그램에서 세법을 쉽게 풀어 전하고 있습니다.</p>
+   <div class="who">
+    <img src="img/hansungmin.jpg" alt="한성민 세무사 프로필 사진" width="480" height="684" loading="lazy">
+    <p>세금을 미리 알고 덜 내도록 돕는 것을 일로 삼고 있습니다. 유튜브 '안낼세금'과 인스타그램에서 세법을 쉽게 풀어 전하고 있습니다.</p>
+   </div>
    <ul>
     <li>달란트세무회계 대표 세무사</li>
     <li>안양시 마을세무사</li>
@@ -167,11 +216,11 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
   <div>
    <h2>세금 정보 채널</h2>
    <div class="chan">
-    <a href="https://www.youtube.com/@안낼세금"><span>유튜브 안낼세금</span><span>구독자 1.1만</span></a>
-    <a href="https://www.instagram.com/nopaytax_kr/"><span>인스타그램 @nopaytax_kr</span><span>팔로워 2.8만</span></a>
-    <a href="https://blog.naver.com/dallanttax"><span>네이버 블로그 달란트택스</span><span>상속·증여·법인</span></a>
-    <a href="https://blog.naver.com/taxsavinglife"><span>네이버 블로그 (사업자 세무)</span><span>안양·평촌 사업자</span></a>
-    <a href="https://pf.kakao.com/_kgxosb"><span>카카오톡 채널 달란트택스</span><span>문의·예약</span></a>
+    <div class="row"><div><b>유튜브 안낼세금</b><small>구독자 1.1만</small></div><a class="go yt" href="https://www.youtube.com/@안낼세금">유튜브 보기</a></div>
+    <div class="row"><div><b>인스타그램 @nopaytax_kr</b><small>팔로워 2.8만</small></div><a class="go ig" href="https://www.instagram.com/nopaytax_kr/">인스타 보기</a></div>
+    <div class="row"><div><b>네이버 블로그 달란트택스</b><small>상속·증여·법인</small></div><a class="go nb" href="https://blog.naver.com/dallanttax">블로그 보기</a></div>
+    <div class="row"><div><b>네이버 블로그 (사업자 세무)</b><small>안양·평촌 사업자</small></div><a class="go nb" href="https://blog.naver.com/taxsavinglife">블로그 보기</a></div>
+    <div class="row"><div><b>카카오톡 채널 달란트택스</b><small>문의·예약</small></div><a class="go kk" href="https://pf.kakao.com/_kgxosb">채널 추가</a></div>
    </div>
   </div>
  </div>
@@ -186,7 +235,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
   <details><summary>상속세 신고기한은 언제까지인가요?</summary><p>상속개시일(사망일)이 속하는 달의 말일부터 6개월 이내입니다. 기한 내에 신고하면 신고세액공제 3%를 받을 수 있습니다.</p></details>
   <details><summary>증여세 신고기한은 언제까지인가요?</summary><p>증여일이 속하는 달의 말일부터 3개월 이내입니다.</p></details>
   <details><summary>개인사업자 종합소득세는 언제 신고하나요?</summary><p>매년 5월 1일부터 5월 31일까지 전년도 소득을 신고합니다. 성실신고확인 대상자는 6월 30일까지입니다.</p></details>
-  <details><summary>안양 말고 다른 지역도 맡기나요?</summary><p>기장과 사업자 세무는 안양·평촌·과천·군포·의왕 지역을 주로 맡고, 상속세·증여세는 전국 의뢰를 받습니다.</p></details>
+  <details><summary>안양 말고 다른 지역도 맡기나요?</summary><p>제주, 부산, 울산은 물론 해외에 계신 고객님들도 여러 해째 맡기고 계십니다. 카카오톡과 전화로 소통하고 자료는 온라인으로 주고받기 때문에 거리는 문제가 되지 않습니다. 세무사가 가까이 있는지보다 소통이 잘 되고 내 상황에 맞게 처리해 주는지가 더 중요합니다.</p></details>
  </div>
 </section>
 
