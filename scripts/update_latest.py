@@ -164,8 +164,8 @@ def main():
     old = page[page.index(START) + len(START):page.index(END)]
 
     parts = []
-    for fn, args in ((youtube_items, ("유튜브 안낼세금", "채널 전체 보기", "https://www.youtube.com/@안낼세금/videos", "yt")),
-                     (blog_items, ("네이버 블로그", "블로그 전체 보기", f"https://blog.naver.com/{BLOG_ID}", "blog"))):
+    for fn, args in ((youtube_items, ("달란트택스 영상", "채널 전체 보기", "https://www.youtube.com/@안낼세금/videos", "yt")),
+                     (blog_items, ("달란트 택스 칼럼", "블로그 전체 보기", f"https://blog.naver.com/{BLOG_ID}", "blog"))):
         try:
             items = fn()
             if not items:
