@@ -95,6 +95,7 @@ def blog_items():
         desc = it.findtext("description") or ""
         img = re.search(r"<img[^>]+src=[\"']([^\"']+)", desc)
         summary = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", desc))).strip()
+        summary = re.sub(r"^안녕하세요[^.!?]{0,40}입니다[.!]?\s*", "", summary)  # 매번 같은 인사말은 빼기
         items.append({
             "title": html.unescape((it.findtext("title") or "").strip()),
             "url": f"https://blog.naver.com/{BLOG_ID}/{log_no}",
