@@ -122,6 +122,24 @@ h2{font-size:clamp(28px,3.4vw,38px);margin-bottom:22px}
 .places{display:flex;flex-wrap:wrap;gap:8px}
 .places span{border:1.5px solid var(--ink);border-radius:999px;padding:6px 14px;font-weight:700;background:var(--panel)}
 .places span.far-away{background:var(--brick);border-color:var(--brick);color:#fff}
+.latest .intro{color:var(--soft);margin:-8px 0 24px;max-width:40em}
+.latest .grid{display:grid;gap:36px}
+@media(min-width:980px){.latest .grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.feed-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;border-bottom:2px solid var(--ink);padding-bottom:10px;margin-bottom:16px}
+.feed-head h3{font-size:22px}
+.feed-head a{font-size:14px;font-weight:700;color:var(--brick);text-decoration:none;white-space:nowrap}
+.cards{display:grid;gap:14px}
+.card{display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr);gap:14px;align-items:start;text-decoration:none;padding-bottom:14px;border-bottom:1px solid var(--rule)}
+.card .thumb{position:relative;display:block;aspect-ratio:16/9;border-radius:4px;overflow:hidden;background:var(--sky2)}
+.card .thumb img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .25s}
+.card:hover .thumb img{transform:scale(1.04)}
+.card.yt .thumb::after{content:"";position:absolute;left:50%;top:50%;width:38px;height:27px;margin:-13px 0 0 -19px;border-radius:7px;background:#e62117 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath d='M3 2l5 3-5 3z' fill='%23fff'/%3E%3C/svg%3E") center/14px no-repeat;opacity:.92}
+.card .noimg{display:flex;align-items:center;justify-content:center;height:100%;padding:8px;font:700 13px/1.35 "Gowun Batang",serif;text-align:center;color:#fff;background:#03a94f}
+.card time{display:block;font-size:13px;color:var(--soft)}
+.card b{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:16px;line-height:1.45}
+.card p{margin:4px 0 0;font-size:14px;color:var(--soft);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.card:hover b{color:var(--brick)}
+@media(max-width:480px){.card{grid-template-columns:minmax(0,120px) minmax(0,1fr)}.card p{display:none}}
 .faq details{border-bottom:1px solid var(--rule);padding:16px 0}
 .faq details:first-of-type{border-top:2px solid var(--ink)}
 .faq summary{cursor:pointer;font-weight:700;font-size:18px;list-style:none;display:flex;justify-content:space-between;gap:16px}
@@ -154,7 +172,7 @@ header nav ul a:hover{color:#ffd36b}
 <header>
  <nav class="band wrap" aria-label="주요 메뉴">
   <a class="logo" href="#top">달란트세무회계</a>
-  <ul><li><a href="#services">업무</a></li><li><a href="#nationwide">전국 상담</a></li><li><a href="#about">세무사 소개</a></li><li><a href="#faq">자주 묻는 질문</a></li><li><a href="#visit">오시는 길</a></li></ul>
+  <ul><li><a href="#services">업무</a></li><li><a href="#latest">최신 콘텐츠</a></li><li><a href="#nationwide">전국 상담</a></li><li><a href="#about">세무사 소개</a></li><li><a href="#faq">자주 묻는 질문</a></li><li><a href="#visit">오시는 길</a></li></ul>
  </nav>
 </header>
 <main id="top">
@@ -191,6 +209,27 @@ header nav ul a:hover{color:#ffd36b}
    <div><span class="tag">매년 5월</span><h3><a href="/anyang-gijang/">종합소득세</a></h3><p class="hook">같은 소득도 경비를 어떻게 잡느냐에 따라 세금이 달라집니다.</p><p>사업소득, 프리랜서, 임대소득 신고와 성실신고확인을 진행합니다.</p></div>
    <div><span class="tag">부동산</span><h3><a href="/anyang-yangdo/">양도소득세</a></h3><p class="hook">파는 시점과 순서만 바꿔도 세금이 달라집니다.</p><p>동안구·만안구 조정대상지역 차이, 1세대 1주택 비과세, 일시적 2주택을 따져 드립니다.</p></div>
   </div>
+ </div>
+</section>
+
+<section class="band latest" id="latest">
+ <div class="wrap">
+  <h2>새로 올린 세금 이야기</h2>
+  <p class="intro">유튜브와 블로그에 올린 최신 글이 자동으로 이곳에 모입니다. 눌러서 바로 보실 수 있습니다.</p>
+  <div class="grid"><!-- LATEST:START -->
+  <div class="feed yt">
+   <div class="feed-head"><h3>유튜브 안낼세금</h3><a href="https://www.youtube.com/@안낼세금/videos" target="_blank" rel="noopener">채널 전체 보기 →</a></div>
+   <div class="cards">
+    <a class="card yt" href="https://www.youtube.com/watch?v=Xpso3_NTGYg" target="_blank" rel="noopener"><span class="thumb"><img src="https://i.ytimg.com/vi/Xpso3_NTGYg/hqdefault.jpg" alt="" loading="lazy" width="480" height="270"></span><span class="txt"><time datetime="2026-11-13">2026.11.13</time><b>장례 후 상속세 맡길 전문가, &#x27;이것&#x27; 모르고 계약하면 세금 폭탄 맞습니다 | 상속전문세무사</b></span></a>
+    <a class="card yt" href="https://www.youtube.com/watch?v=7KlO10BRmxs" target="_blank" rel="noopener"><span class="thumb"><img src="https://i.ytimg.com/vi/7KlO10BRmxs/hqdefault.jpg" alt="" loading="lazy" width="480" height="270"></span><span class="txt"><time datetime="2026-10-15">2026.10.15</time><b>가만히 있다 세금 폭탄 맞습니다! 자녀에게 무조건 &#x27;현금 상속&#x27; 해야 하는 이유</b></span></a>
+    <a class="card yt" href="https://www.youtube.com/watch?v=EtsNTSMfOCI" target="_blank" rel="noopener"><span class="thumb"><img src="https://i.ytimg.com/vi/EtsNTSMfOCI/hqdefault.jpg" alt="" loading="lazy" width="480" height="270"></span><span class="txt"><time datetime="2026-10-06">2026.10.06</time><b>가족간 계좌이체 준 것 다시 돌려받으면 어떻게될까?</b></span></a>
+   </div>
+  </div>
+  <div class="feed blog">
+   <div class="feed-head"><h3>네이버 블로그</h3><a href="https://blog.naver.com/dallanttax" target="_blank" rel="noopener">블로그 전체 보기 →</a></div>
+   <div class="cards"></div>
+  </div>
+  <!-- LATEST:END --></div>
  </div>
 </section>
 
